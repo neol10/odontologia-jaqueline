@@ -15,7 +15,7 @@ Thumbs.db
 *.log
 npm-debug.log*
 
-# Arquivos brutos locais já processados em public/media e public/clinica
-hero web.mp4
-hero-mobile.mp4
-imagens/
+# Arquivos brutos locais na raiz já processados em public/media e public/clinica
+/hero web.mp4
+/hero-mobile.mp4
+/imagens/
