@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F7F3EC;
+  --color-nude: #E8DDD0;
+  --color-forest: #1E2B26;
+  --color-forest-deep: #15201C;
+  --color-champagne: #C9A96A;
+  --color-graphite: #2B2B2B;
+  --color-muted: #5C5852;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+    overflow-x: clip;
+    background-color: #F7F3EC;
+    color: #2B2B2B;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: clip;
+    margin: 0;
+    background-color: #F7F3EC;
+    color: #2B2B2B;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Sombra sutil e localizada para legibilidade sobre o vídeo sem caixas opacas */
+.hero-text-shadow {
+  text-shadow: 0 2px 18px rgba(16, 22, 19, 0.52), 0 1px 4px rgba(16, 22, 19, 0.35);
+}
+
+.hero-text-shadow-light {
+  text-shadow: 0 1px 10px rgba(247, 243, 236, 0.45);
+}
+
+/* Linha hair-line editorial */
+.hairline-gold {
+  background: linear-gradient(90deg, rgba(201, 169, 106, 0) 0%, rgba(201, 169, 106, 0.75) 50%, rgba(201, 169, 106, 0) 100%);
+}
